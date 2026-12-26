@@ -1,0 +1,26 @@
+# Rupeeya — Supabase CLI configuration
+project_id = "rupeeya"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+enabled = true
+enable_signup = true
+
+[functions.sync-user-role]
+verify_jwt = true
+
+[functions.send-manual-notification]
+verify_jwt = true
+
+[functions.send-print-reminders]
+verify_jwt = false

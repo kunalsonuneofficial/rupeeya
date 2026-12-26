@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="32" fill="#10B981"/>
+  <rect x="8" y="8" width="112" height="106" rx="26" fill="#22C55E"/>
+  <circle cx="64" cy="62" r="38" fill="#FCD34D" stroke="#D97706" stroke-width="5"/>
+  <circle cx="64" cy="62" r="30" fill="#FDE68A"/>
+  <!-- Cute expressive eyes -->
+  <ellipse cx="51" cy="54" rx="4.5" ry="5.5" fill="#1E293B"/>
+  <ellipse cx="77" cy="54" rx="4.5" ry="5.5" fill="#1E293B"/>
+  <circle cx="52.5" cy="52" r="1.8" fill="#FFFFFF"/>
+  <circle cx="78.5" cy="52" r="1.8" fill="#FFFFFF"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="43" cy="64" rx="5" ry="3" fill="#FB7185" opacity="0.55"/>
+  <ellipse cx="85" cy="64" rx="5" ry="3" fill="#FB7185" opacity="0.55"/>
+  <!-- Happy smile -->
+  <path d="M53 69 C57 76, 71 76, 75 69" stroke="#1E293B" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Little rupee crest crown -->
+  <path d="M55 39 H73 M55 44 H73 M66 39 C70 39 70 48 64 49 L56 49 L69 57" stroke="#B45309" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.0"/>
+  <circle cx="64" cy="24" r="9" fill="#FFFFFF" stroke="#059669" stroke-width="3"/>
+  <text x="64" y="28.5" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="12" fill="#059669">₹</text>
+</svg>
